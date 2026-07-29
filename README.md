@@ -6,13 +6,19 @@ Aegis Tracker is an ultra-high-performance, Go-based telemetry ingestion platfor
 
 ## 🚀 Benchmark Results & Performance Metrics
 
-Stress test results executed on **Apple Silicon M2** processing 1,000,000 packets:
+Stress test executed on **Apple Silicon M2** pushing **1,000,000 packets** via 50 concurrent workers:
 
-* **Throughput:** **~9.15 Million RPS** (Requests Per Second)
-* **Execution Time:** **~109 ms** (for 1,000,000 packets)
+* **Throughput:** **~16.79 Million RPS** (`16,791,107 req/sec`)
+* **Execution Time:** **~59.55 ms** (for 1,000,000 packets)
 * **Data Integrity:** **100%** (Enforced by CRC32 Checksum & Custom Binary Frame Verification)
 * **Error Rate:** **0.00%**
 
+```text
+================ STREAM LOAD TEST RESULTS ================
+Total Packets Sent : 1000000
+Time Elapsed       : 59.555333ms
+Throughput (RPS)   : 16791107.52 req/sec
+==========================================================
 ---
 
 ## 🏗️ Architecture Overview
